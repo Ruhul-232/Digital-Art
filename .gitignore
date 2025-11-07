@@ -1,6 +1,8 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
+# ==============================
 # dependencies
+# ==============================
 /node_modules
 /.pnp
 .pnp.*
@@ -10,36 +12,92 @@
 !.yarn/releases
 !.yarn/versions
 
+# ==============================
 # testing
+# ==============================
 /coverage
 
+# ==============================
 # next.js
+# ==============================
 /.next/
 /out/
 
+# ==============================
 # production
+# ==============================
 /build
+/dist/                # Added – common JS build folder
 
+# ==============================
 # misc
+# ==============================
 .DS_Store
 *.pem
+Thumbs.db             # Added – Windows-generated thumbnail cache
+.vscode/              # Added – local VS Code settings
+.idea/                # Added – IntelliJ/JetBrains IDE settings
+*.swp                 # Added – Vim swap files
+*.tmp                 # Added – temp files
+*.temp                # Added – temp files
+*.bak                 # Added – backup files
+*.old                 # Added – backup files
+*.orig                # Added – merge conflict backups
+*.cache               # Added – cache folder
+.cache/               # Added – cache directory
+.genkit/*
 
+# ==============================
 # debug
+# ==============================
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.log                 # Added – all generic logs
 
+# ==============================
 # vercel
+# ==============================
 .vercel
 
+# ==============================
 # typescript
+# ==============================
 *.tsbuildinfo
 next-env.d.ts
 
-.genkit/*
-.env*
+# ==============================
+# environment files
+# ==============================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*                 # (you had this already)
 
+# ==============================
 # firebase
+# ==============================
 firebase-debug.log
 firestore-debug.log
+
+# ==============================
+# Git internals (avoid nested repos)
+# ==============================
+.git/                 # Added – prevent nested .git folders
+.gitignore            # Added – don’t commit ignore file copies
+
+# ==============================
+# Generated or Migrated Data (custom project)
+# ==============================
+generated-artists.json   # Added
+update-artworks.js       # Added
+migrate-data.js          # Added
+generate-artists.js      # Added
+
+# ==============================
+# Coverage / Reports
+# ==============================
+coverage/               # Added duplicate for clarity
