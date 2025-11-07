@@ -771,3 +771,7 @@ export function getArtworkById(id: string): Artwork | undefined {
 export function findImageById(id: string): ImageRecord | undefined {
     return images.find(img => img.id === id);
 }
+
+export function getArtworksByArtist(artistId: string): Artwork[] {
+  return artworks.filter(artwork => artwork.artistId === artistId);
+}
