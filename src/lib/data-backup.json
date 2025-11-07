@@ -1,0 +1,104 @@
+{
+  "users": [
+    {
+      "id": "user-123",
+      "name": "Casey Buyer",
+      "email": "casey@example.com",
+      "password": "password123",
+      "role": "buyer",
+      "avatarId": "1015",
+      "bio": "Art enthusiast and collector of contemporary pieces.",
+      "joinedDate": "2023-01-15T00:00:00Z"
+    },
+    {
+      "id": "user-456",
+      "name": "Alex",
+      "email": "alex@example.com",
+      "password": "password123",
+      "role": "buyer",
+      "avatarId": "1005",
+      "bio": "Digital art lover and aspiring curator.",
+      "joinedDate": "2023-03-22T00:00:00Z"
+    },
+    {
+      "id": "user-789",
+      "name": "Jordan",
+      "email": "jordan@example.com",
+      "password": "password123",
+      "role": "buyer",
+      "avatarId": "1005",
+      "bio": "Surrealism collector and art blogger.",
+      "joinedDate": "2023-05-10T00:00:00Z"
+    }
+  ],
+  "artists": [
+    {
+      "id": "artist-1",
+      "name": "Elena Petrova",
+      "bio": "An abstract artist from Kyiv, Elena explores the relationship between color and emotion, creating vibrant canvases that speak to the soul.",
+      "avatarId": "10"
+    },
+    {
+      "id": "artist-2",
+      "name": "Kenji Tanaka",
+      "bio": "Based in Tokyo, Kenji is a master of digital surrealism. His work often features dreamlike landscapes and impossible architecture.",
+      "avatarId": "20"
+    },
+    {
+      "id": "artist-3",
+      "name": "Maria Garcia",
+      "bio": "A portrait artist from Madrid, Maria captures the essence of her subjects with a unique blend of classical technique and modern flair.",
+      "avatarId": "30"
+    }
+  ],
+  "artworks": [
+    {
+      "id": "art-1",
+      "title": "Chromatic Pulse",
+      "artistId": "artist-1",
+      "description": "A dynamic explosion of color, representing the chaotic yet beautiful nature of urban life.",
+      "price": 450,
+      "category": "Abstract",
+      "imageId": "101",
+      "biddingEnabled": true,
+      "startPrice": 300,
+      "currentBid": 450,
+      "auctionEndDate": "2024-01-15T00:00:00Z",
+      "bids": [
+        { "id": "bid-1", "artworkId": "art-1", "userId": "user-456", "userName": "Alex", "userAvatarId": "1005", "amount": 350, "timestamp": "2024-01-10T10:00:00Z" },
+        { "id": "bid-2", "artworkId": "art-1", "userId": "user-123", "userName": "Casey Buyer", "userAvatarId": "1015", "amount": 450, "timestamp": "2024-01-12T15:00:00Z" }
+      ]
+    },
+    {
+      "id": "art-2",
+      "title": "The Whispering City",
+      "artistId": "artist-2",
+      "description": "A surreal cityscape that seems to float in a twilight sky, where buildings whisper secrets to the moon.",
+      "price": 780,
+      "category": "Surrealism",
+      "imageId": "102"
+    }
+  ],
+  "boards": [
+    {
+      "id": "board-1",
+      "userId": "user-123",
+      "name": "Modern Abstract",
+      "description": "My collection of contemporary abstract artworks",
+      "coverImageId": "101",
+      "isPublic": true,
+      "createdAt": "2023-06-01T00:00:00Z",
+      "updatedAt": "2023-06-15T00:00:00Z"
+    }
+  ],
+  "pins": [
+    {
+      "id": "pin-1",
+      "userId": "user-123",
+      "artworkId": "art-1",
+      "boardId": "board-1",
+      "note": "Love the vibrant colors!",
+      "pinnedAt": "2023-06-02T00:00:00Z"
+    }
+  ]
+}
